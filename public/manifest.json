@@ -1,0 +1,17 @@
+{
+  "short_name": "Project Z",
+  "name": "Project Z - Penjadwalan Otomatis Sekolah",
+  "icons": [
+    {
+      "src": "/src/assets/images/project_z_logo_1779690092528.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "display": "standalone",
+  "orientation": "any"
+}

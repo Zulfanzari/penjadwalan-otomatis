@@ -1,0 +1,152 @@
+{
+  "teachers": [
+    {
+      "id": "guru-1",
+      "nama": "Drs. Akhmad Syaifudin, M.Pd.",
+      "mapel": [
+        {
+          "mapelName": "Matematika Wajib",
+          "alokasiJam": 4
+        },
+        {
+          "mapelName": "Matematika Peminatan",
+          "alokasiJam": 3
+        }
+      ]
+    },
+    {
+      "id": "guru-2",
+      "nama": "Siti Aminah, S.Pd.",
+      "mapel": [
+        {
+          "mapelName": "Bahasa Indonesia",
+          "alokasiJam": 4
+        },
+        {
+          "mapelName": "Bahasa Inggris",
+          "alokasiJam": 3
+        }
+      ]
+    },
+    {
+      "id": "guru-3",
+      "nama": "Budi Utomo, M.T.",
+      "mapel": [
+        {
+          "mapelName": "Informatika",
+          "alokasiJam": 3
+        },
+        {
+          "mapelName": "Fisika",
+          "alokasiJam": 4
+        }
+      ]
+    },
+    {
+      "id": "guru-4",
+      "nama": "Dewi Sri Lestari, M.Si.",
+      "mapel": [
+        {
+          "mapelName": "Kimia",
+          "alokasiJam": 3
+        },
+        {
+          "mapelName": "Biologi",
+          "alokasiJam": 3
+        }
+      ]
+    },
+    {
+      "id": "guru-5",
+      "nama": "Eko Prasetyo, S.Pd.",
+      "mapel": [
+        {
+          "mapelName": "Pendidikan Jasmani",
+          "alokasiJam": 2
+        },
+        {
+          "mapelName": "Sejarah Indonesia",
+          "alokasiJam": 2
+        }
+      ]
+    },
+    {
+      "id": "guru-6",
+      "nama": "Rian Hidayat, M.Kom.",
+      "mapel": [
+        {
+          "mapelName": "Informatika",
+          "alokasiJam": 4
+        }
+      ]
+    }
+  ],
+  "rombels": [
+    {
+      "id": "rombel-1",
+      "nama": "10-A",
+      "tingkat": "10"
+    },
+    {
+      "id": "rombel-2",
+      "nama": "10-B",
+      "tingkat": "10"
+    },
+    {
+      "id": "rombel-3",
+      "nama": "11-MIPA 1",
+      "tingkat": "11"
+    },
+    {
+      "id": "rombel-4",
+      "nama": "11-IPS",
+      "tingkat": "11"
+    },
+    {
+      "id": "rombel-5",
+      "nama": "12-MIPA",
+      "tingkat": "12"
+    },
+    {
+      "id": "rombel-6",
+      "nama": "12-IPS",
+      "tingkat": "12"
+    }
+  ],
+  "laboratories": [
+    {
+      "id": "lab-1",
+      "nama": "Lab Komputer Utama",
+      "kapasitas": 2
+    },
+    {
+      "id": "lab-2",
+      "nama": "Lab IPA Terpadu",
+      "kapasitas": 1
+    }
+  ],
+  "settings": {
+    "hariSekolah": [
+      "Senin",
+      "Selasa",
+      "Rabu",
+      "Kamis",
+      "Jumat"
+    ],
+    "jamPerHari": 8,
+    "maxJamBerturutTurut": 3
+  },
+  "kelasGabungan": [
+    {
+      "id": "gabungan-1",
+      "rombelIds": [
+        "rombel-5",
+        "rombel-6"
+      ],
+      "guruId": "guru-6",
+      "mapelName": "Informatika",
+      "labId": "lab-1"
+    }
+  ],
+  "schedules": []
+}

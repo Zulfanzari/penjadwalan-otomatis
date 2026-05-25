@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Penjadwalan Pelajaran Otomatis",
+  "description": "Sistem otomatis pembuat jadwal pelajaran sekolah yang mengalokasikan guru, mata pelajaran, rombel, dan laboratorium dengan constraint solver, dilengkapi fitur ekspor Excel dan cetak PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
